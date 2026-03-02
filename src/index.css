@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.h1class:hover {
+  transform: scaleY(1.5);
+}
+
+.button1:hover {
+  transform: scale(1.1, 1.4)
+}
